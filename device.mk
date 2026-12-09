@@ -641,3 +641,6 @@ $(call inherit-product-if-exists, device/xiaomi/tapas-miuicamera/device.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/xiaomi/tapas/tapas-vendor.mk)
+
+# Face Unlock
+TARGET_FACE_UNLOCK_SUPPORTED := true

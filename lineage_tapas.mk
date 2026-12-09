@@ -26,3 +26,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="tapas_global-user 15 AQ3A.240829.003 OS2.0.207.0.VMTMIXM release-keys" \
     BuildFingerprint=Redmi/tapas_global/tapas:15/AQ3A.240829.003/OS2.0.207.0.VMTMIXM:user/release-keys \
     DeviceProduct=tapas
+
+TARGET_SUPPORTS_BLUR := false
+CRDROID_MAINTAINER := kamiinarappCI

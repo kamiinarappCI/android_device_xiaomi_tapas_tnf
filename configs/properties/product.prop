@@ -56,3 +56,13 @@ ro.vendor.radio.features_common=3
 # MAJOR_CLASS: 0x02 -> 2 (Phone)
 # MINOR_CLASS: 0x0C -> 12 (Smart Phone)
 bluetooth.device.class_of_device=90,2,12
+
+# MistOS
+ro.mist.display=1080 x 2400, 120 hz
+ro.mist.battery=5000mah
+ro.mist.soc=Snapdragon® 685
+ro.mist.camera=50MP + 8MP + 2MP
+ro.mist.front=13MP
+ro.mist.platform=SM6225
+ro.mist.screen=6.67’ Amoled
+ro.mist.device.name=REDMI Note 12

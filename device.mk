@@ -646,8 +646,7 @@ $(call inherit-product, vendor/xiaomi/tapas/tapas-vendor.mk)
 MISTOS_MAINTAINER := kamiinarappCI
 
 # Enable GMS with pico package
-WITH_GMS := true
-TARGET_USES_PICO_GAPPS := true
+WITH_GMS := false
 
 # Enable UI enhancements
 TARGET_ENABLE_BLUR := false

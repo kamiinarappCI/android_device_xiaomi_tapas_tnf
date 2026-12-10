@@ -641,3 +641,16 @@ $(call inherit-product-if-exists, device/xiaomi/tapas-miuicamera/device.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/xiaomi/tapas/tapas-vendor.mk)
+
+# Set maintainer
+MISTOS_MAINTAINER := kamiinarappCI
+
+# Enable GMS with pico package
+WITH_GMS := true
+TARGET_USES_PICO_GAPPS := true
+
+# Enable UI enhancements
+TARGET_ENABLE_BLUR := false
+
+# Enable features
+TARGET_SUPPORTS_QUICK_TAP := true
